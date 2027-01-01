@@ -23,3 +23,6 @@ install(PROGRAMS
 	"${CMAKE_CURRENT_BINARY_DIR}/beam-eval-until-stable"
 	DESTINATION bin
 	)
+
+enable_testing()
+add_test(NAME bleu-other-directory COMMAND bash "${CMAKE_CURRENT_SOURCE_DIR}/tests/bleu.sh")

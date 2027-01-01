@@ -28,6 +28,8 @@ Scripts wer.sh, ter.sh and bleu.sh ares provided as examples of
 the script that needs to be supplied to
 bootstrap_resampling.pl to evaluate MT performance.
 Note: ter.sh and bleu.sh need software not distributed in this package.
+For bleu.sh, place the executable mteval-v14.pl next to bleu.sh or on
+your PATH. Input paths are relative to the directory you run it from.
 
 -------------------------------------------------------------------
 
